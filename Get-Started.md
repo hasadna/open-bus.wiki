@@ -13,5 +13,5 @@ As described before the project domain is **planned info** (GTFS) and **real tim
 1. Get familiar with SIRI SM format. You should understand the difference between SIRI-SM and SIRI-VM [(Wikipedia)](https://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information). Understand the information we get from Israeli Ministry of Transport [(ICD SM 2.7)](https://www.gov.il/BlobFolder/generalpage/real_time_information_siri/he/ICD-SM.pdf)
 
 ## High level of processing the information 
-![](http://yuml.me/a2dd1a53.png)
-[https://yuml.me/edit/a2dd1a53](https://yuml.me/edit/a2dd1a53)
+![](http://yuml.me/d64377f7.png)
+[https://yuml.me/edit/d64377f7](https://yuml.me/edit/d64377f7)
