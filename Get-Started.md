@@ -3,7 +3,7 @@ Hi you!
 Welcome to Open-Bus Project. in this page we include some recommendation for newcomers to understand better our project and your opportunities to contribute to it. 
 
 ## About Open-Bus project
-Open Bus is a open source project of The Public Knowledge Workshop [(about)](http://www.hasadna.org.il/about-us/). The project aims is to develop tools to **retrieve** data from Israeli Ministry of Transport (IMOT) and Road Safety, **analyze** it and **provide insights** on:
+Open Bus is a open source project of The Public Knowledge Workshop [(about)](http://www.hasadna.org.il/about-us/). The project aims is to develop tools to **retrieve** data from Israeli Ministry of Transport (IMOT), **analyze** it and **provide insights** on:
 1. Quality-of-Service of public transport - We wish to compare the planned trips to the actual trips.
 1. Based on real time information, show how accessible are different locations and resources by public transport.    
 
