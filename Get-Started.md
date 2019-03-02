@@ -10,7 +10,8 @@ Open Bus is a open source project of The Public Knowledge Workshop [(about)](htt
 ## Get basic knowledge on project's domain  
 As described before the project domain is **planned info** (GTFS) and **real time info** (SIRI) of israeli public transportation:
 1. Get familiar with GTFS format. You should know the differences between _route_ and _trip_  and how connected trips file to stop_times, calendar, shapes files. please find the information about it at [Google Transit APIs ](https://developers.google.com/transit/gtfs/reference/) and at [Israeli Ministry of Transport](https://www.gov.il/he/Departments/General/gtfs_general_transit_feed_specifications)
-1. Get familiar with SIRI SM format. You should understand the difference between SIRI-SM and SIRI-VM [(Wikipedia)](https://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information). Understand the information we get from Israeli Ministry of Transport [(ICD SM 2.7)](https://www.gov.il/BlobFolder/generalpage/real_time_information_siri/he/ICD-SM.pdf)
+2. Get familiar with SIRI SM format. You should understand the difference between SIRI-SM and SIRI-VM [(Wikipedia)](https://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information). Understand the information we get from Israeli Ministry of Transport [(ICD SM 2.7)](https://www.gov.il/BlobFolder/generalpage/real_time_information_siri/he/ICD-SM.pdf)
+3. [This post](http://www.geoint.co.il/%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%AA-gtfs) (in Hebrew) by Yehuda Horn may help learning a little about both GTFS and SIRI.
 
 ## High level of processing the information 
 ![](http://yuml.me/d64377f7.png)
