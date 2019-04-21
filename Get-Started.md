@@ -18,6 +18,9 @@ How to work by your assignments - [read this](https://github.com/hasadna/open-bu
 
 # אורחים
 
+`(most of the content here was written by Aviv on November 2018)`
+
+
 Hi you! 
 
 Welcome to Open-Bus Project. in this page we include some recommendation for newcomers to understand better our project and your opportunities to contribute to it. 
