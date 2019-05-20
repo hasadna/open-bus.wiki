@@ -2,6 +2,8 @@
 
 This doc will include information about the SIRI data, more details and relevant discussions can be found in the linked issue.
 
+See also the SIRI retriever code [README](https://github.com/hasadna/open-bus/tree/siri-doc/siri), and link to this page from here.
+
 ============
 # Introduction
 
