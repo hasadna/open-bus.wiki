@@ -7,7 +7,7 @@ See also the SIRI retriever code [README](https://github.com/hasadna/open-bus/tr
 ============
 # Introduction
 
-Real-time bus data is routinely being downloaded from the Israel Ministry of Transport (MoT), using SIRI-SM protocol. In brief, MoT exposes real-time bus data through a web-service. Our SIRI retriever service queries online MoT's web-service for every on-route vehicle and log the responses. This documentation includes information about the SIRI-SM protocol, our retriever service, and the retrieved data.
+Real-time bus data is being routinely downloaded from the Israel Ministry of Transport (MoT) through SIRI-SM protocol. MoT exposes real-time bus data through a web-service. Our [siri_retriever](https://github.com/hasadna/open-bus/tree/siri-doc/siri) service queries online MoT's web-service for every vehicle and logs the responses. This documentation includes information about the SIRI-SM protocol, our retriever service, and the retrieved data.
 
 # Data Source
 ## SIRI-SM protocol
