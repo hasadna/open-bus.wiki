@@ -23,8 +23,9 @@ Our SIRI data reteriever is an open soure Java process that queries MOT service 
 
 
 # Raw Data
-**Missing info: **
-**1. What are the format of the raw results that siri retriever gets? What are the fields in the raw response?**
+**Missing info:**   
+**1. What are the format of the raw results that siri retriever gets? What are the fields in the raw response?**  
+Response from evyatar - The response in an xml file, which undergoes basic parsing to a csv, which we save as log files that are being the input for splunk.  
 **2. What are the stages between the raw answers and the Splunk table?**
 
 
