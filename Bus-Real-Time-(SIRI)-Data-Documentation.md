@@ -19,7 +19,7 @@ Full documentation (in Hebrew) of MoT's web-service can be found in their websit
 
 
 # SIRI retriever
-Our SIRI data reteriever is an open soure Java process that queries MOT service around the clock, and logs the SIRI data results after a minimal processing. Our current querying policy results with a GPS location for every bus in Israel approximately every minute. For more information about this operation, refer to the [README of the SIRI retriever code README](https://github.com/hasadna/open-bus/tree/siri-doc/siri). 
+Our SIRI data reteriever is an open soure Java process that queries MOT service around the clock, and logs the SIRI data results after a minimal processing. Our current querying policy results with a GPS location for every bus in Israel approximately every minute. For more information about this operation, refer to the [README of the SIRI retriever code](https://github.com/hasadna/open-bus/tree/siri-doc/siri). 
 
 
 # Raw Data
@@ -30,35 +30,28 @@ Our SIRI data reteriever is an open soure Java process that queries MOT service 
 
 
 # Data fields
+** missing - specification of where these feilds are coming from - the raw data or our preprocessing? **
+** missing - do we want to fill in the types? do we have types specifications in Splunk? **
+** TODO - Provide 1-1 mappings for agencies **
+
+Basics:
+- Every row in this database represents a single GPS positioning of a single bus at a specific time. 
+- Many items have two actual fields: the ID field and the name field, which is mostly a string with an informative name. There should be a 1-1 mapping between these fields.
+- ID types are mostly represented by integers, but it is recommended to treat them as strings.
+
+
 | Field Name | Expected Type | Description |
 | - | - | - |
-| agency_id | ? | ? |
-| bus_id | ? | ? |
-| date | ? | ? |
-| date_hour | ? | ? |
-| date_mday | ? | ? |
-| date_minute | ? | ? |
-| date_month | ? | ? |
-| date_second | ? | ? |
-| date_wday | ? | ? |
-| date_year | ? | ? |
-| date_zone | ? | ? |
-| eventtype | ? | ? |
-| host | ? | ? |
-| index | ? | ? |
-| lat | ? | ? |
-| linecount | ? | ? |
-| lon | ? | ? |
-| planned_start_time | ? | ? |
-| predicted_end_time | ? | ? |
-| punct | ? | ? |
+| agency_id | ID | The agency/brand that operates the service. |
+| bus_id | ID | Identifier of the vehicle. Different agencies have different conventions for bus identifiers, and they can also change these conventions without prior notice. It is absolutely not recommended to rely on such conventions for generalize solutions, however, they can be useful in specific case investigations. For example, Kavim & Egged use the actual bus licence plate, while Dan uses an internal ID. bus_id can be used to track the vehicle along time across routes. |
+| date | YYYY-MM-DD | "date recorded". The date in which we got the GPS position response. This is not always the date of the bus trip (think about trips around midnight) and we are working on adding the trip planned date to the logs (issue [#183](https://github.com/hasadna/open-bus/issues/183)) |
+| lat | float | GPS latitude coordinate in WGS84 standard |
+| lon | float | GPS longitude coordinate in WGS84 standard |
+| planned_start_time | HH:MM:SS | Planned time of departure from the first stop |
+| predicted_end_time | HH:MM:SS | Predicted time of arrival to the last stop. This prediction can change during the trip. We assume that this prediction is currently based on a rough estimation of the distance left to the final destination, and it does not indclude traffic and irregular events |
 | route_id | ? | ? |
 | route_short_name | ? | ? |
 | service_id | ? | ? |
-| source | ? | ? |
-| sourcetype | ? | ? |
-| splunk_server | ? | ? |
-| splunk_server_group | ? | ? |
 | time_recorded | ? | ? |
 | timeendpos | ? | ? |
 | timestamp | ? | ? |
