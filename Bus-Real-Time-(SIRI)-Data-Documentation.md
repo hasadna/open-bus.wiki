@@ -30,7 +30,40 @@ Our SIRI data reteriever is an open soure Java process that queries MOT service 
 
 
 # Data fields
-**TBD**
+| Field Name | Expected Type | Description |
+| - | - | - |
+| agency_id | ? | ? |
+| bus_id | ? | ? |
+| date | ? | ? |
+| date_hour | ? | ? |
+| date_mday | ? | ? |
+| date_minute | ? | ? |
+| date_month | ? | ? |
+| date_second | ? | ? |
+| date_wday | ? | ? |
+| date_year | ? | ? |
+| date_zone | ? | ? |
+| eventtype | ? | ? |
+| host | ? | ? |
+| index | ? | ? |
+| lat | ? | ? |
+| linecount | ? | ? |
+| lon | ? | ? |
+| planned_start_time | ? | ? |
+| predicted_end_time | ? | ? |
+| punct | ? | ? |
+| route_id | ? | ? |
+| route_short_name | ? | ? |
+| service_id | ? | ? |
+| source | ? | ? |
+| sourcetype | ? | ? |
+| splunk_server | ? | ? |
+| splunk_server_group | ? | ? |
+| time_recorded | ? | ? |
+| timeendpos | ? | ? |
+| timestamp | ? | ? |
+| timestartpos | ? | ? |
+
 
 
 # Complementary data: GTFS
