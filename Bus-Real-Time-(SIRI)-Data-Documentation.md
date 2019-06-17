@@ -1,6 +1,6 @@
 **Work-in-progress, part of issue [#184](https://github.com/hasadna/open-bus/issues/184)**
 
-This doc will include information about the SIRI data, more details and relevant discussions can be found in the linked issue.
+This doc will include information about the SIRI data. More details and relevant discussions can be found in the linked issue.
 
 ============
 # Introduction
@@ -50,7 +50,7 @@ Basics:
 | lon | float | GPS longitude coordinate in WGS84 standard |
 | planned_start_time | HH:MM:SS | Planned time of departure from the first stop |
 | predicted_end_time | HH:MM:SS | Predicted time of arrival to the last stop. This prediction can change during the trip. We assume that this prediction is currently based on a rough estimation of the distance left to the final destination, and it does not indclude traffic and irregular events |
-| route_id | ? | ? |
+| route_id | ID | Route identifier. Unofficialy, route represents a specific path that the bus travels. There can be multiple routes per  |
 | route_short_name | ? | ? |
 | service_id | ? | ? |
 | time_recorded | ? | ? |
