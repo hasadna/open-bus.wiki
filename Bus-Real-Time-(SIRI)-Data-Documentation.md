@@ -58,8 +58,11 @@ Basics:
 | timestamp | ? | ? |
 | timestartpos | ? | ? |
 
-
-
+# SIRI log v2
+Each line in siri log v2 could be parsed by the following format:
+````
+{responseTimestamp},[line {lineName} v {licensePlate} oad {departureTime} ea {expectedArrivalTime}],{operatorRef},{lineRef},{lineName},{journeyRef},{departureTime},{licensePlate},{expectedArrivalTime},{recordedAt},{lon},{lan},{dataFrameRef},{stopPointRef},{vehicleAtStopStr},v2
+````
 # Complementary data: GTFS
 GTFS is the format MOT uses to publish planned bus schedules in Israel. It contains the list of route ids, agencies, trip times, stops and route geographical shapes. These data is being downloaded by us daily and used for two main purposes:
 1. Direct SIRI-retriever to up-to-date stops to query.
