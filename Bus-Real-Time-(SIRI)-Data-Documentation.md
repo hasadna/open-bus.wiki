@@ -18,20 +18,20 @@ In Israel, the Ministry of Transport maintains a web-service to publish real-tim
 Full documentation (in Hebrew) of MoT's web-service can be found in their website: [https://www.gov.il/he/Departments/General/real_time_information_siri](https://www.gov.il/he/Departments/General/real_time_information_siri), ([Archived version](https://web.archive.org/web/20190421212334/https://www.gov.il/he/Departments/General/real_time_information_siri)  Apr. 2019).
 
 
-# SIRI retriever
-Our SIRI data reteriever is an open soure Java process that queries MOT service around the clock, and logs the SIRI data results after a minimal processing. Our current querying policy results with a GPS location for every bus in Israel approximately every minute. For more information about this operation, refer to the [README of the SIRI retriever code](https://github.com/hasadna/open-bus/tree/siri-doc/siri). 
+# SIRI Retriever
+Our SIRI data retriever is an open soure Java process that queries MOT service around the clock, and logs the SIRI data results after a minimal processing. Our current querying policy results with a GPS location for every bus in Israel approximately every minute. For more information about this operation, refer to the [README of the SIRI retriever code](https://github.com/hasadna/open-bus/tree/siri-doc/siri). 
 
 
 # Raw Data
 **Missing info:**   
-**1. What are the format of the raw results that siri retriever gets? What are the fields in the raw response?**  
-Response from evyatar - The response in an xml file, which undergoes basic parsing to a csv, which we save as log files that are being the input for splunk.  
+**1. What are the format of the raw results that SIRI retriever gets? What are the fields in the raw response?**  
+Response from Evyatar - The response in an XML file, which undergoes basic parsing to a CSV, which we save as log files that are being the input for Splunk.  
 **2. What are the stages between the raw answers and the Splunk table?**
 
 
 
 # Data fields
-** missing - specification of where these feilds are coming from - the raw data or our preprocessing? **
+** missing - specification of where these fields are coming from - the raw data or our preprocessing? **
 ** missing - do we want to fill in the types? do we have types specifications in Splunk? **
 ** TODO - Provide 1-1 mappings for agencies **
 
